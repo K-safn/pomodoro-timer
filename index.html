@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="tomato">🍅</div>
+        <h1>Pomodoro Timer</h1>
+
+        <div class="timer-display">
+            <span id="minutes">25</span>:<span id="seconds">60</span>
+        </div>
+
+        <div class="session-type">
+            <span id="session-label">Work Session</span>
+        </div>
+
+        <div class="controls">
+            <button id="start-pause" class="btn primary">Start</button>
+            <button id="reset" class="btn secondary">Reset</button>
+        </div>
+
+        <div class="progress-bar">
+            <div id="progress" class="progress-fill"></div>
+        </div>
+
+        <div class="stats">
+            <div class="stat">
+                <span class="stat-label">Completed Sessions:</span>
+                <span id="completed-sessions">0</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="renderer.js"></script>
+</body>
+
+</html>
